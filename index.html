@@ -332,55 +332,14 @@
                             <!-- <img class="auto" src="./source/I don't know....png"> -->
                         </td>
                         <td width="100%" valign="top">
-                            <p><strong>TaskFlow</strong><br>
-                                A task-based runtime on distributed-memory system<br>
-                                Advised by <a href="http://iacoma.cs.uiuc.edu/josep/torrellas.html">Josep Torrellas</a> and <a href="https://snir.cs.illinois.edu/">Marc Snir</a>, UIUC, Jan. 2021 - May. 2021</p>
-                            <p>TaskFlow is a simple but efficient task-based runtime for distributed-memory systems. It adopts the PTG-based task programming model that enables reduced time/memory overhead and fine-grained synchronization. It executes tasks according to an explicit task dependency graph and uses active messages to proactively signal remote tasks.</p>
-                            <p>We implement TaskFlow based on Argobots and MPI. We perform a collection of micro-benchmarks and mini-applications to evaluate the performance of its various configurations and compare it with two established PTG-based task systems, TaskTorrent and PaRSEC. The benchmark results show that TaskFlow generally achieves the best performance under various circumstances.</p>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td width="0%">
-                            <!-- <img class="auto" src="./source/I don't know....png"> -->
-                        </td>
-                        <td width="100%" valign="top">
                             <p><strong>Asynchronous RPC Library (ARL)</strong><br>
                                 A high-throughput RPC system with node-level aggregation and single-node work-stealing<br>
                                 Advised by <a href="https://people.eecs.berkeley.edu/~aydin/">Aydın Buluç</a> and <a href="https://people.eecs.berkeley.edu/~yelick/">Kathy Yelick</a>, LBNL, Aug. 2019 - Jul. 2020<br>
                                 <a href="https://github.com/JiakunYan/arl">GitHub</a></p>
-                            <p>Data-driven HPC applications suffer significant overheads for their fine-grained communication pattern. ARL is a high-throughput RPC system that targets at this kind of data-driven applications. It uses Remote Procedure Call (RPC) to provide powerful expressiveness. It achieves high performance through node-level aggregation, work-stealing, and innovate concurrent data structures. It also provides a flexible programming interface for users to program.</p>
-                            <p>Node-level aggregation is the primary idea underlying the ARL system, which aggregates RPC requests sharing the same source and target node and sends them together as one large message. Using this methodology, ARL is able to utilize high bandwidth across cores on the same node to achieve low overhead and high throughput.</p>
-                            <p>Work-stealing is another important feature of the ARL system. Every core could execute(steal) inbound RPC requests of other cores on the same target node. In this way, ARL could reduce attentiveness-sensitivity and load imbalance problems.
-                                <p>I am the main developer of the ARL system. ARL is developed as a C++ header-only library based on <a href="https://gasnet.lbl.gov/">the GASNet_EX communication library</a>.</p>
+                            <p>ARL is a high-throughput remote procedure call (RPC) library for data-driven applications with fine-grained communication. It aggregates requests bound for the same node into larger messages and lets cores on a node steal each other's incoming requests. I was its main developer; it is built on the GASNet-EX communication library.</p>
                         </td>
                     </tr>
-                    <tr>
-                        <td width="0%">
-                            <!-- <img class="auto" src="./source/I don't know....png"> -->
-                        </td>
-                        <td width="100%" valign="top">
-                            <p><strong>RDMA vs. RPC for Implementing Distributed Data Structures</strong><br>
-                                Advised by <a href="https://people.eecs.berkeley.edu/~aydin/">Aydın Buluç</a> and <a href="https://people.eecs.berkeley.edu/~yelick/">Kathy Yelick</a>, LBNL, Aug. 2019 - Sep. 2019<br></p>
-                            <p>RDMA and RPC are two primary ways for implementing distributed data structures. In this project, we compared the implementation of distributed data structures using RDMA and RPC. We developed an analytical model to predict the performance of RDMA- and RPC- based data structures based on their constituent operations, and then compared it with real-world performance.</p>
-                            <p>My primary focus in this project is to design and conduct experiments to investigate the attentiveness problem of RPC, which became one of the motivations for the later ARL system project.</p>
-                            <p>This project is accepted by IA<sup>3</sup> workshop, Supercomputing 2019.</p>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td width="0%">
-<!--                            <img class="auto" src="./source/bcl-rust.png">-->
-                        </td>
-                        <td width="100%" valign="top">
-                            <p><strong>Berkeley Container Library in Rust</strong><br>
-                                A memory-safe distributed data structure library in Rust<br>
-                                CS267 course project, UC Berkeley, Mar. 2019 - May 2019 <br>
-                                Advised by <a href="https://people.eecs.berkeley.edu/~brock/">Benjamin Brock</a> <br>
-                                <a href="https://github.com/bhelfer/RustBCL">GitHub</a></p>
-                            <p>The Berkeley Container Library (BCL) is a distributed data structure library based on RDMA written in C++. Rust is a system programming language for both safety and high performance. We re-designed and implemented BCL using Rust to provide several safety guarantees for the distributed data structures, including data race, memory leaking, type check, and explicit type convert.</p>
-                            <p>I was one of the main developers of BCL in Rust. I developed the global pointer based on OpenSHMEM backend, which is the base for high-level data structure and has little overhead compared to the raw backend functions, and the global guard, which prevents data race in reference to the mutex struct in Rust. I also contributed some codes to the distributed Array, GuardArray struct and their benchmarks.</p>
-                        </td>
-                    </tr>
-                </table>
+                    </table>
             </td>
         </tr>
     </table>
