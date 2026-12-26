@@ -81,12 +81,13 @@
                             <p align="center">
                                 <name>Jiakun Yan</name>
                             </p>
-                            <p>I am a member of technical staff at Advanced Micro Devices (AMD) Research. I work on developing GPU communication software and programming models for AI and HPC workloads. 
+                            <p>I am a researcher at Advanced Micro Devices (AMD) Research, where I work on GPU communication software and programming models for AI and HPC workloads.</p>
                             <p> Before that, I completed a Ph.D. in computer science at
                                 University of Illinois at Urbana-Champaign advised by
                                 <a href="https://snir.cs.illinois.edu/">Marc Snir</a>, where I worked on designing better communication libraries for highly dynamic/irregular HPC programming systems and applications.</p>
-                            <p>I am the main developer of <a href="https://uiuc-hpc.github.io/lci/">LCI</a> 
-                                and also working/worked on <a href="https://www.mpich.org/">MPICH</a>, 
+                            <p>I lead the development of <a href="https://github.com/uiuc-hpc/lci">LCI</a> and
+                                <a href="https://github.com/AMDResearch/kiwi">KIWI</a>
+                                and have contributed to <a href="https://www.mpich.org/">MPICH</a>, 
                                 <a href="https://hpx.stellar-group.org/">HPX</a>, 
                                 <a href="https://legion.stanford.edu/">Legion</a>, and 
                                 <a href="https://charmplusplus.org/">Charm++</a>.</p>
@@ -116,24 +117,6 @@
                 </table>
             </td>
         </tr>
-        <!-- <tr>
-            <td>
-                <!-- Research Interest-->
-                <heading>Research Interest</heading>
-                <table class="subsection">
-                    <tr>
-                        <td>
-                            <!-- <p><strong>Research Interest</strong><br> -->
-                            <p>My research interest lies in parallel computing and the broader computer system
-                                area. Currently, I am interested in designing high-level task-based programming models
-                                and low-level communication systems to better utilize modern parallel architectures and
-                                improve the performance, scalability, and programmability of modern parallel
-                                applications.</p>
-                        </td>
-                    </tr>
-                </table>
-            </td>
-        </tr> -->
         <tr>
             <td>
                 <!-- Education -->
@@ -143,8 +126,8 @@
                         <tr>
                             <td>
                                 <p><strong>University of Illinois at Urbana-Champaign</strong>, USA, from Aug. 2020 to Dec. 2025<br>
-                                    Computer Science Ph.D. student,
-                                    advised by <a href="https://snir.cs.illinois.edu/">Marc Snir</a></p>
+                                    Ph.D. in Computer Science, advised by <a href="https://snir.cs.illinois.edu/">Marc Snir</a><br>
+                                    Dissertation: <em>Rethinking Communication Libraries for Asynchronous Multithreaded Runtimes</em></p>
                             </td>
                         </tr>
                         <tr>
@@ -166,9 +149,15 @@
         <tr>
             <td>
                 <!-- Experience -->
-                <heading>Past Experience</heading>
+                <heading>Experience</heading>
                 <table class="subsection">
                     <tbody>
+                        <tr>
+                            <td>
+                                <p>AMD Research, USA, from Jan. 2026 to present<br>
+                                    Software System Design Engineer, working with Brad Beckmann</p>
+                            </td>
+                        </tr>
                         <tr>
                             <td>
                                 <p>GPU Software - Legate Group, NVIDIA Research, USA, from May. 2024 to Aug. 2024<br>
@@ -203,20 +192,35 @@
                 <heading>Publications</heading>
                 <table class="subsection">
                     <tr>
-                        <td><strong>Jiakun Yan</strong>, Marc Snir, and Yanfei Guo. "Examining MPI and its Extensions for Asynchronous Multithreaded Communication." Proceedings of the 32nd European MPI Users' Group Meeting (EuroMPI), 2025.
-                            [ <a href="source/eurompi25_hpx_mpich.pdf">preprint</a> ]</td>
+                        <td><strong>Jiakun Yan</strong>, Shiksha Patel, David Sidler, Gengyu Rao, Brandon Potter, and Bradford Beckmann. "A Fast, Programmable GPU-to-CPU Invocation Layer for GPU-Initiated Communication." arXiv preprint, 2026.
+                            [ <a href="https://arxiv.org/abs/2611.23848">preprint</a> | <a href="https://github.com/AMDResearch/kiwi">code</a> ]</td>
+                    </tr>
+                    <tr>
+                        <td>Ritvik Rao, <strong>Jiakun Yan</strong>, Aditya Bhosale, and Laxmikant V. Kalé. "Reconverse: A New Scheduling Library for Multithreaded Task-Based Runtime Systems." In Workshops of The International Conference for High Performance Computing, Networking, Storage, and Analysis (SC-W), 2026.</td>
+                    </tr>
+                    <tr>
+                        <td>Johnathan Alsop, Bradford Beckmann, Brandon Potter, <strong>Jiakun Yan</strong>, Aurelien Bouteiller, Omri Mor, Fabian Ritter, Tony Tye, and Sameer Sahasrabuddhe. "A New Lens on Multi-GPU Communication: API-Level Memory Models for Portable Optimization." arXiv preprint, 2026.
+                            [ <a href="https://arxiv.org/abs/2610.16190">preprint</a> ]</td>
+                    </tr>
+                    <tr>
+                        <td>Minyu Cheng, <strong>Jiakun Yan</strong>, and Marc Snir. "Multithreaded Fine-Grained Asynchronous BSP for Integer Sorting with LCI and OpenMP." In Workshop on Advances in Parallel and Distributed Computational Models (IPDPS APDCM), 2026.
+                            [ <a href="https://arxiv.org/abs/2605.25340">preprint</a> ]</td>
+                    </tr>
+                    <tr>
+                        <td>Gregor Daiß, Patrick Diehl, <strong>Jiakun Yan</strong>, John K. Holmen, Rahulkumar Gayatri, Christoph Junghans, Alexander Straub et al. "Asynchronous-Many-Task Systems: Challenges and Opportunities--Scaling an AMR Astrophysics Code on Exascale machines using Kokkos and HPX." International Journal of High Performance Computing Applications 40(2):196–216, 2026.
+                            [ <a href="https://arxiv.org/abs/2412.15518">preprint</a> ]</td>
                     </tr>
                     <tr>
                         <td><strong>Jiakun Yan</strong>, and Marc Snir. "LCI: a Lightweight Communication Interface for Efficient Asynchronous Multithreaded Communication." The International Conference for High Performance Computing, Networking, Storage, and Analysis (SC), 2025.
                             [ <a href="https://arxiv.org/abs/2505.01864">preprint</a> ]</td>
                     </tr>
                     <tr>
-                        <td><strong>Jiakun Yan</strong>, Hartmut Kaiser, and Marc Snir. "Understanding the Communication Needs of Asynchronous Many-Task Systems--A Case Study of HPX+ LCI." arXiv preprint, 2025.
-                            [ <a href="https://arxiv.org/abs/2503.12774">preprint</a> ]</td>
+                        <td><strong>Jiakun Yan</strong>, Marc Snir, and Yanfei Guo. "Examining MPI and its Extensions for Asynchronous Multithreaded Communication." Proceedings of the 32nd European MPI Users' Group Meeting (EuroMPI), 2025.
+                            [ <a href="source/eurompi25_hpx_mpich.pdf">preprint</a> ]</td>
                     </tr>
                     <tr>
-                        <td>Daiß, Gregor, Patrick Diehl, <strong>Jiakun Yan</strong>, John K. Holmen, Rahulkumar Gayatri, Christoph Junghans, Alexander Straub et al. "Asynchronous-Many-Task Systems: Challenges and Opportunities--Scaling an AMR Astrophysics Code on Exascale machines using Kokkos and HPX." arXiv preprint, 2024.
-                            [ <a href="https://arxiv.org/abs/2412.15518">preprint</a> ]</td>
+                        <td><strong>Jiakun Yan</strong>, Hartmut Kaiser, and Marc Snir. "Understanding the Communication Needs of Asynchronous Many-Task Systems--A Case Study of HPX+ LCI." arXiv preprint, 2025.
+                            [ <a href="https://arxiv.org/abs/2503.12774">preprint</a> ]</td>
                     </tr>
                     <tr>
                         <td><strong>Jiakun Yan</strong>, and Marc Snir. "Contemplating a Lightweight Communication Interface for Asynchronous Many-Task Systems" In Workshop on Asynchronous Many-Task Systems and Applications (WAMTA), 2025.
@@ -278,6 +282,9 @@
                 <heading>Services</heading>
                 <table class="oneLineSubsection">
                     <tr>
+                        <td>Program Committee: IEEE IPDPS 2027 (AI/ML track)</td>
+                    </tr>
+                    <tr>
                         <td>Session Chair: WAMTA 2025</td>
                     </tr>
                 </table>
@@ -290,16 +297,27 @@
                 <table class="projectSubsection">
                     <tr>
                         <td width="0%">
+                        </td>
+                        <td width="100%" valign="top">
+                            <p><strong>KIWI</strong><br>
+                                A reverse-offload programming model for GPUs<br>
+                                Jan. 2026 - present<br>
+                                <a href="https://github.com/AMDResearch/kiwi">GitHub</a> | <a href="https://arxiv.org/abs/2611.23848">Paper</a>
+                            </p>
+                            <p>KIWI lets GPUs offload work to CPUs through a fast, programmable interface. Its expert-parallel layer, KIWI-EP, communicates up to 2.3x faster than existing libraries and has been integrated into AMD's <a href="https://github.com/ROCm/mori">MORI</a> library.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="0%">
                             <!-- <img class="auto" src="./source/I don't know....png"> -->
                         </td>
                         <td width="100%" valign="top">
                             <p><strong>The Lightweight Communication Interface (LCI)</strong><br>
-                                A cool communication runtime for parallel libraries and frameworks<br>
-                                Advised by <a href="https://snir.cs.illinois.edu/">Marc Snir</a>, UIUC, Aug. 2020 - present<br>
-                                <a href="https://uiuc-hpc.github.io/lci/">LCI Homepage</a>
+                                A communication library for asynchronous multithreaded communication<br>
+                                Aug. 2020 - present<br>
+                                <a href="https://github.com/uiuc-hpc/lci">GitHub</a>
                             </p>
-                            <p>The Lightweight Communication Interface (LCI) is a low-level communication runtime. It aims to provide efficient support for applications with asynchronous, multithreaded, irregular communication patterns. It is designed with task-based runtimes as the target clients but should be general enough to apply to other irregular applications such as graph analysis/sparse linear algebra. Its major features include (a) flexible communication primitives and signaling mechanisms (b) better multithread performance (c) explicit user control of communication behaviors and resources.</p>
-                            <p>I am one of the major developers of LCI. I developed the Libfabric backend of LCI to enable LCI to run on the Cray/GNI platforms. I am evaluating the multithreaded performance of LCI and exploring ways, such as utilizing multiple hardware contexts, to improve its multi-threaded performance.</p>
+                            <p>LCI is a communication library designed for task-based runtime systems and other programs whose many threads communicate independently. I have been its principal developer since 2020 and designed its current version, LCI 2. LCI is the network layer of Charm++ 9 and a network backend of HPX.</p>
                         </td>
                     </tr>
                     <tr>
@@ -307,73 +325,15 @@
                             <!-- <img class="auto" src="./source/I don't know....png"> -->
                         </td>
                         <td width="100%" valign="top">
-                            <p><strong>HPX + LCI</strong><br>
-                                Integrating LCI into a task-based programming runtime<br>
-                                Advised by <a href="https://snir.cs.illinois.edu/">Marc Snir</a>, UIUC, Aug. 2021 - present<br>
+                            <p><strong>HPX and Charm++ on LCI</strong><br>
+                                Bringing LCI to task-based runtime systems<br>
+                                Aug. 2021 - present<br>
                                 <a href="https://hpx-docs.stellar-group.org/latest/html/manual/using_the_lci_parcelport.html">HPX Manual -- using the LCI parcelport</a>
                             </p>
-                            <p>The <a href="https://github.com/STEllAR-GROUP/hpx/">High Performance ParalleX (HPX)</a> is a runtime system known for its support for the asynchronous task programming model. Currently, HPX uses MPI as its major communication backend. In this project, we would like to add an LCI parcelport for HPX and compare the new HPX/LCI system with the original HPX/MPI system to investigate: (a) how efficiently the current LCI can interact with HPX. (b) where LCI can further improve to better support the communication requirement of asynchronous task frameworks.</p>
-                            <p>The first version of a full-fledged LCI parcelport implementation has been merged to the HPX master branch
-                               and will be shipped with HPX release 1.9.0. We evaluated the performance using a real-world application,
-                               Octo-Tiger : a star system simulator based on the fast multipole method on adaptive Octrees. The LCI parcelport
-                               achieved 40% performance speedup compared to the MPI parcelport on 32 nodes/4096 cores.
-                            </p>
+                            <p>I wrote HPX's LCI parcelport, shipped since HPX 1.8.0, and its LCW parcelport, shipped in HPX 2.0.0. On 1,720 nodes of NERSC Perlmutter, the LCI parcelport ran the Octo-Tiger astrophysics code 1.73x faster than HPX's MPI parcelport. I also co-designed Reconverse, the new runtime system of Charm++ 9, designed its communication layer, and wrote its LCI backend.</p>
                         </td>
                     </tr>
-                    <tr>
-                        <td width="0%">
-                            <!-- <img class="auto" src="./source/I don't know....png"> -->
-                        </td>
-                        <td width="100%" valign="top">
-                            <p><strong>TaskFlow</strong><br>
-                                A task-based runtime on distributed-memory system<br>
-                                Advised by <a href="http://iacoma.cs.uiuc.edu/josep/torrellas.html">Josep Torrellas</a> and <a href="https://snir.cs.illinois.edu/">Marc Snir</a>, UIUC, Jan. 2021 - May. 2021</p>
-                            <p>TaskFlow is a simple but efficient task-based runtime for distributed-memory systems. It adopts the PTG-based task programming model that enables reduced time/memory overhead and fine-grained synchronization. It executes tasks according to an explicit task dependency graph and uses active messages to proactively signal remote tasks.</p>
-                            <p>We implement TaskFlow based on Argobots and MPI. We perform a collection of micro-benchmarks and mini-applications to evaluate the performance of its various configurations and compare it with two established PTG-based task systems, TaskTorrent and PaRSEC. The benchmark results show that TaskFlow generally achieves the best performance under various circumstances.</p>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td width="0%">
-                            <!-- <img class="auto" src="./source/I don't know....png"> -->
-                        </td>
-                        <td width="100%" valign="top">
-                            <p><strong>Asynchronous RPC Library (ARL)</strong><br>
-                                A high-throughput RPC system with node-level aggregation and single-node work-stealing<br>
-                                Advised by <a href="https://people.eecs.berkeley.edu/~aydin/">Aydın Buluç</a> and <a href="https://people.eecs.berkeley.edu/~yelick/">Kathy Yelick</a>, LBNL, Aug. 2019 - Jul. 2020<br>
-                                <a href="https://github.com/JiakunYan/arl">GitHub</a></p>
-                            <p>Data-driven HPC applications suffer significant overheads for their fine-grained communication pattern. ARL is a high-throughput RPC system that targets at this kind of data-driven applications. It uses Remote Procedure Call (RPC) to provide powerful expressiveness. It achieves high performance through node-level aggregation, work-stealing, and innovate concurrent data structures. It also provides a flexible programming interface for users to program.</p>
-                            <p>Node-level aggregation is the primary idea underlying the ARL system, which aggregates RPC requests sharing the same source and target node and sends them together as one large message. Using this methodology, ARL is able to utilize high bandwidth across cores on the same node to achieve low overhead and high throughput.</p>
-                            <p>Work-stealing is another important feature of the ARL system. Every core could execute(steal) inbound RPC requests of other cores on the same target node. In this way, ARL could reduce attentiveness-sensitivity and load imbalance problems.
-                                <p>I am the main developer of the ARL system. ARL is developed as a C++ header-only library based on <a href="https://gasnet.lbl.gov/">the GASNet_EX communication library</a>.</p>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td width="0%">
-                            <!-- <img class="auto" src="./source/I don't know....png"> -->
-                        </td>
-                        <td width="100%" valign="top">
-                            <p><strong>RDMA vs. RPC for Implementing Distributed Data Structures</strong><br>
-                                Advised by <a href="https://people.eecs.berkeley.edu/~aydin/">Aydın Buluç</a> and <a href="https://people.eecs.berkeley.edu/~yelick/">Kathy Yelick</a>, LBNL, Aug. 2019 - Sep. 2019<br></p>
-                            <p>RDMA and RPC are two primary ways for implementing distributed data structures. In this project, we compared the implementation of distributed data structures using RDMA and RPC. We developed an analytical model to predict the performance of RDMA- and RPC- based data structures based on their constituent operations, and then compared it with real-world performance.</p>
-                            <p>My primary focus in this project is to design and conduct experiments to investigate the attentiveness problem of RPC, which became one of the motivations for the later ARL system project.</p>
-                            <p>This project is accepted by IA<sup>3</sup> workshop, Supercomputing 2019.</p>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td width="0%">
-<!--                            <img class="auto" src="./source/bcl-rust.png">-->
-                        </td>
-                        <td width="100%" valign="top">
-                            <p><strong>Berkeley Container Library in Rust</strong><br>
-                                A memory-safe distributed data structure library in Rust<br>
-                                CS267 course project, UC Berkeley, Mar. 2019 - May 2019 <br>
-                                Advised by <a href="https://people.eecs.berkeley.edu/~brock/">Benjamin Brock</a> <br>
-                                <a href="https://github.com/bhelfer/RustBCL">GitHub</a></p>
-                            <p>The Berkeley Container Library (BCL) is a distributed data structure library based on RDMA written in C++. Rust is a system programming language for both safety and high performance. We re-designed and implemented BCL using Rust to provide several safety guarantees for the distributed data structures, including data race, memory leaking, type check, and explicit type convert.</p>
-                            <p>I was one of the main developers of BCL in Rust. I developed the global pointer based on OpenSHMEM backend, which is the base for high-level data structure and has little overhead compared to the raw backend functions, and the global guard, which prevents data race in reference to the mutex struct in Rust. I also contributed some codes to the distributed Array, GuardArray struct and their benchmarks.</p>
-                        </td>
-                    </tr>
-                </table>
+                    </table>
             </td>
         </tr>
     </table>
