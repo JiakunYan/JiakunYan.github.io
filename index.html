@@ -16,7 +16,6 @@
             --link: #1772d0;
             --link-hover: #f09228;
             --rule: #e5e5e5;
-            --tag-bg: #eef4fb;
         }
 
         * {
@@ -115,23 +114,11 @@
             color: var(--muted);
         }
 
-        .pub {
-            display: flex;
-            gap: 14px;
-        }
-
-        .tag {
-            flex-shrink: 0;
-            width: 92px;
-            height: fit-content;
-            margin-top: 2px;
-            padding: 1px 0;
-            border-radius: 4px;
-            background: var(--tag-bg);
-            color: var(--link);
-            font-size: 13px;
+        h3 {
+            margin: 22px 0 10px;
+            color: var(--muted);
+            font-size: 16px;
             font-weight: 700;
-            text-align: center;
         }
 
         .pub-title {
@@ -178,11 +165,6 @@
                 flex-direction: column;
                 gap: 0;
             }
-
-            .pub {
-                flex-direction: column;
-                gap: 4px;
-            }
         }
     </style>
 </head>
@@ -207,9 +189,9 @@
 
         <section>
             <h2>Publications</h2>
+            <h3>2026</h3>
             <ul class="plain">
                 <li class="pub">
-                    <span class="tag">Preprint</span>
                     <div>
                         <div class="pub-title">A Fast, Programmable GPU-to-CPU Invocation Layer for GPU-Initiated Communication</div>
                         <div><span class="me">Jiakun Yan</span>, Shiksha Patel, David Sidler, Gengyu Rao, Brandon Potter, and Bradford Beckmann</div>
@@ -217,7 +199,6 @@
                     </div>
                 </li>
                 <li class="pub">
-                    <span class="tag">SC-W'26</span>
                     <div>
                         <div class="pub-title">Reconverse: A New Scheduling Library for Multithreaded Task-Based Runtime Systems</div>
                         <div>Ritvik Rao, <span class="me">Jiakun Yan</span>, Aditya Bhosale, and Laxmikant V. Kalé</div>
@@ -225,7 +206,6 @@
                     </div>
                 </li>
                 <li class="pub">
-                    <span class="tag">Preprint</span>
                     <div>
                         <div class="pub-title">A New Lens on Multi-GPU Communication: API-Level Memory Models for Portable Optimization</div>
                         <div>Johnathan Alsop, Bradford Beckmann, Brandon Potter, <span class="me">Jiakun Yan</span>, Aurelien Bouteiller, Omri Mor, Fabian Ritter, Tony Tye, and Sameer Sahasrabuddhe</div>
@@ -233,7 +213,6 @@
                     </div>
                 </li>
                 <li class="pub">
-                    <span class="tag">APDCM'26</span>
                     <div>
                         <div class="pub-title">Multithreaded Fine-Grained Asynchronous BSP for Integer Sorting with LCI and OpenMP</div>
                         <div>Minyu Cheng, <span class="me">Jiakun Yan</span>, and Marc Snir</div>
@@ -241,15 +220,16 @@
                     </div>
                 </li>
                 <li class="pub">
-                    <span class="tag">IJHPCA'26</span>
                     <div>
                         <div class="pub-title">Asynchronous-Many-Task Systems: Challenges and Opportunities — Scaling an AMR Astrophysics Code on Exascale Machines Using Kokkos and HPX</div>
                         <div>Gregor Daiß, Patrick Diehl, <span class="me">Jiakun Yan</span>, John K. Holmen, Rahulkumar Gayatri, Christoph Junghans, Alexander Straub, et al.</div>
                         <div class="detail">International Journal of High Performance Computing Applications 40(2):196–216, 2026 · <a href="https://arxiv.org/abs/2412.15518">preprint</a></div>
                     </div>
                 </li>
+            </ul>
+            <h3>2025</h3>
+            <ul class="plain">
                 <li class="pub">
-                    <span class="tag">SC'25</span>
                     <div>
                         <div class="pub-title">LCI: a Lightweight Communication Interface for Efficient Asynchronous Multithreaded Communication</div>
                         <div><span class="me">Jiakun Yan</span> and Marc Snir</div>
@@ -257,7 +237,6 @@
                     </div>
                 </li>
                 <li class="pub">
-                    <span class="tag">EuroMPI'25</span>
                     <div>
                         <div class="pub-title">Examining MPI and its Extensions for Asynchronous Multithreaded Communication</div>
                         <div><span class="me">Jiakun Yan</span>, Marc Snir, and Yanfei Guo</div>
@@ -265,7 +244,6 @@
                     </div>
                 </li>
                 <li class="pub">
-                    <span class="tag">Preprint</span>
                     <div>
                         <div class="pub-title">Understanding the Communication Needs of Asynchronous Many-Task Systems — A Case Study of HPX+LCI</div>
                         <div><span class="me">Jiakun Yan</span>, Hartmut Kaiser, and Marc Snir</div>
@@ -273,23 +251,26 @@
                     </div>
                 </li>
                 <li class="pub">
-                    <span class="tag">WAMTA'25</span>
                     <div>
                         <div class="pub-title">Contemplating a Lightweight Communication Interface for Asynchronous Many-Task Systems</div>
                         <div><span class="me">Jiakun Yan</span> and Marc Snir</div>
                         <div class="detail">Workshop on Asynchronous Many-Task Systems and Applications (WAMTA), 2025 · <a href="https://arxiv.org/abs/2503.15400">preprint</a></div>
                     </div>
                 </li>
+            </ul>
+            <h3>2023</h3>
+            <ul class="plain">
                 <li class="pub">
-                    <span class="tag">SC-W'23</span>
                     <div>
                         <div class="pub-title">Design and Analysis of the Network Software Stack of an Asynchronous Many-task System — The LCI parcelport of HPX</div>
                         <div><span class="me">Jiakun Yan</span>, Hartmut Kaiser, and Marc Snir</div>
                         <div class="detail">Workshops of the International Conference on High Performance Computing, Network, Storage, and Analysis (SC-W), 2023 · <a href="source/paw-atm23_hpx_lci.pdf">pdf</a></div>
                     </div>
                 </li>
+            </ul>
+            <h3>2019</h3>
+            <ul class="plain">
                 <li class="pub">
-                    <span class="tag">IA³'19</span>
                     <div>
                         <div class="pub-title">RDMA vs. RPC for Implementing Distributed Data Structures</div>
                         <div>Benjamin Brock, Yuxin Chen, <span class="me">Jiakun Yan</span>, John Owens, Aydın Buluç, and Katherine Yelick</div>
