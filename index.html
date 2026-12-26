@@ -188,6 +188,34 @@
         </header>
 
         <section>
+            <h2>Projects</h2>
+            <div class="project">
+                <div class="entry-head">
+                    <strong>KIWI</strong>
+                    <span class="date">Jan. 2026 – present</span>
+                </div>
+                <div class="detail">A reverse-offload programming model for GPUs · <a href="https://github.com/AMDResearch/kiwi">GitHub</a> · <a href="https://arxiv.org/abs/2611.23848">Paper</a></div>
+                <p>KIWI lets GPUs offload work to CPUs through a fast, programmable interface. Its expert-parallel layer, KIWI-EP, communicates up to 2.3x faster than existing libraries and has been integrated into AMD's <a href="https://github.com/ROCm/mori">MORI</a> library.</p>
+            </div>
+            <div class="project">
+                <div class="entry-head">
+                    <strong>The Lightweight Communication Interface (LCI)</strong>
+                    <span class="date">Aug. 2020 – present</span>
+                </div>
+                <div class="detail">A communication library for asynchronous multithreaded communication · <a href="https://github.com/uiuc-hpc/lci">GitHub</a> · <a href="https://arxiv.org/abs/2505.01864">Paper</a></div>
+                <p>LCI is a communication library designed for task-based runtime systems and other programs whose many threads communicate independently. I have been its principal developer since 2020 and designed its current version, LCI 2. LCI is the network layer of Charm++ 9 and a network backend of HPX.</p>
+            </div>
+            <div class="project">
+                <div class="entry-head">
+                    <strong>HPX and Charm++ on LCI</strong>
+                    <span class="date">Aug. 2021 – present</span>
+                </div>
+                <div class="detail">Bringing LCI to task-based runtime systems · <a href="https://hpx-docs.stellar-group.org/latest/html/manual/using_the_lci_parcelport.html">HPX Manual — using the LCI parcelport</a></div>
+                <p>I wrote HPX's LCI parcelport, shipped since HPX 1.8.0, and its LCW parcelport, shipped in HPX 2.0.0. On 1,720 nodes of NERSC Perlmutter, the LCI parcelport ran the Octo-Tiger astrophysics code 1.73x faster than HPX's MPI parcelport. I also co-designed Reconverse, the new runtime system of Charm++ 9, designed its communication layer, and wrote its LCI backend.</p>
+            </div>
+        </section>
+
+        <section>
             <h2>Education</h2>
             <ul class="plain">
                 <li>
@@ -247,34 +275,6 @@
                     <div class="detail">Research Assistant, working with <a href="https://people.eecs.berkeley.edu/~aydin/">Aydın Buluç</a> and <a href="https://people.eecs.berkeley.edu/~yelick/">Kathy Yelick</a></div>
                 </li>
             </ul>
-        </section>
-
-        <section>
-            <h2>Projects</h2>
-            <div class="project">
-                <div class="entry-head">
-                    <strong>KIWI</strong>
-                    <span class="date">Jan. 2026 – present</span>
-                </div>
-                <div class="detail">A reverse-offload programming model for GPUs · <a href="https://github.com/AMDResearch/kiwi">GitHub</a> · <a href="https://arxiv.org/abs/2611.23848">Paper</a></div>
-                <p>KIWI lets GPUs offload work to CPUs through a fast, programmable interface. Its expert-parallel layer, KIWI-EP, communicates up to 2.3x faster than existing libraries and has been integrated into AMD's <a href="https://github.com/ROCm/mori">MORI</a> library.</p>
-            </div>
-            <div class="project">
-                <div class="entry-head">
-                    <strong>The Lightweight Communication Interface (LCI)</strong>
-                    <span class="date">Aug. 2020 – present</span>
-                </div>
-                <div class="detail">A communication library for asynchronous multithreaded communication · <a href="https://github.com/uiuc-hpc/lci">GitHub</a> · <a href="https://arxiv.org/abs/2505.01864">Paper</a></div>
-                <p>LCI is a communication library designed for task-based runtime systems and other programs whose many threads communicate independently. I have been its principal developer since 2020 and designed its current version, LCI 2. LCI is the network layer of Charm++ 9 and a network backend of HPX.</p>
-            </div>
-            <div class="project">
-                <div class="entry-head">
-                    <strong>HPX and Charm++ on LCI</strong>
-                    <span class="date">Aug. 2021 – present</span>
-                </div>
-                <div class="detail">Bringing LCI to task-based runtime systems · <a href="https://hpx-docs.stellar-group.org/latest/html/manual/using_the_lci_parcelport.html">HPX Manual — using the LCI parcelport</a></div>
-                <p>I wrote HPX's LCI parcelport, shipped since HPX 1.8.0, and its LCW parcelport, shipped in HPX 2.0.0. On 1,720 nodes of NERSC Perlmutter, the LCI parcelport ran the Octo-Tiger astrophysics code 1.73x faster than HPX's MPI parcelport. I also co-designed Reconverse, the new runtime system of Charm++ 9, designed its communication layer, and wrote its LCI backend.</p>
-            </div>
         </section>
 
         <section>
