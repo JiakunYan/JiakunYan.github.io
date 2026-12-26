@@ -1,343 +1,439 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <meta http-equiv="Content-Type" content="text/html"; charset="utf-8">
-    <style id="stndz-style"></style>
-    <meta name="viewport" content="width=800">
-    <meta name="generator" content="HTML Tidy for Linux/x86 (vers 11 February 2007), see www.w3.org">
-    <style type="text/css">
-    a {
-        color: #1772d0;
-        text-decoration: none;
-    }
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Jiakun Yan, researcher at AMD Research working on GPU communication software and programming models for AI and HPC.">
+    <title>Jiakun Yan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --text: #222;
+            --muted: #666;
+            --link: #1772d0;
+            --link-hover: #f09228;
+            --rule: #e5e5e5;
+            --tag-bg: #eef4fb;
+        }
 
-    a:focus,
-    a:hover {
-        color: #f09228;
-        text-decoration: none;
-    }
+        * {
+            box-sizing: border-box;
+        }
 
-    table.subsection td {
-        padding: 10px 20px 10px 20px;
-    }
+        body {
+            margin: 0;
+            color: var(--text);
+            font-family: 'Lato', Verdana, Helvetica, sans-serif;
+            font-size: 16px;
+            line-height: 1.55;
+        }
 
-    table.projectSubsection td {
-        padding: 20px 20px 20px 20px;
-    }
+        main {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 48px 24px 64px;
+        }
 
-    table.oneLineSubsection td {
-        padding: 0px 20px 0px 20px;
-    }
+        a {
+            color: var(--link);
+            text-decoration: none;
+        }
 
-    img.auto {
-        max-width: 100%;
-        max-height: 100%;
-    }
+        a:hover,
+        a:focus {
+            color: var(--link-hover);
+        }
 
-    body,
-    td,
-    th,
-    tr,
-    p,
-    a {
-        font-family: 'Lato', Verdana, Helvetica, sans-serif;
-        font-size: 14px
-    }
+        header {
+            display: flex;
+            gap: 36px;
+            align-items: center;
+        }
 
-    strong {
-        font-family: 'Lato', Verdana, Helvetica, sans-serif;
-        font-size: 14px;
-    }
+        header img {
+            width: 220px;
+            height: 260px;
+            flex-shrink: 0;
+            object-fit: cover;
+            object-position: 38% 30%;
+            border-radius: 8px;
+        }
 
-    heading {
-        font-family: 'Lato', Verdana, Helvetica, sans-serif;
-        font-size: 22px;
-    }
+        h1 {
+            margin: 0 0 4px;
+            font-size: 34px;
+            font-weight: 700;
+        }
 
-    name {
-        font-family: 'Lato', Verdana, Helvetica, sans-serif;
-        font-size: 32px;
-    }
+        .role {
+            margin: 0 0 16px;
+            color: var(--muted);
+        }
 
-    span.highlight {
-        background-color: #ffffd0;
-    }
+        header p {
+            margin: 0 0 12px;
+        }
+
+        .links a {
+            margin-right: 18px;
+            font-weight: 700;
+        }
+
+        h2 {
+            margin: 44px 0 16px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid var(--rule);
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        ul.plain {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        ul.plain>li {
+            margin-bottom: 14px;
+        }
+
+        .entry-head {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .date {
+            flex-shrink: 0;
+            color: var(--muted);
+        }
+
+        .detail {
+            color: var(--muted);
+        }
+
+        .pub {
+            display: flex;
+            gap: 14px;
+        }
+
+        .tag {
+            flex-shrink: 0;
+            width: 92px;
+            height: fit-content;
+            margin-top: 2px;
+            padding: 1px 0;
+            border-radius: 4px;
+            background: var(--tag-bg);
+            color: var(--link);
+            font-size: 13px;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .pub-title {
+            font-weight: 700;
+        }
+
+        .me {
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        .project {
+            margin-bottom: 26px;
+        }
+
+        .project p {
+            margin: 6px 0 0;
+        }
+
+        footer {
+            margin-top: 56px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        @media (max-width: 640px) {
+            main {
+                padding: 28px 18px 48px;
+            }
+
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+            }
+
+            header img {
+                width: 160px;
+                height: 190px;
+            }
+
+            .entry-head {
+                flex-direction: column;
+                gap: 0;
+            }
+
+            .pub {
+                flex-direction: column;
+                gap: 4px;
+            }
+        }
     </style>
-    <!-- <link rel="shortcut icon" href="./source/icon.png"> -->
-    <title>Jiakun Yan's Homepage</title>
 </head>
 
 <body>
-    <table width="800" cellpadding="20px" align="center">
-        <tr>
-            <td>
-                <table class="subsection">
-                    <tr>
-                        <td width="40%">
-                            <img src="./source/JiakunYan.jpg" width="100%">
-                        </td>
-                        <td width="70%" valign="middle">
-                            <p align="center">
-                                <name>Jiakun Yan</name>
-                            </p>
-                            <p>I am a researcher at Advanced Micro Devices (AMD) Research, where I work on GPU communication software and programming models for AI and HPC workloads.</p>
-                            <p> Before that, I completed a Ph.D. in computer science at
-                                University of Illinois at Urbana-Champaign advised by
-                                <a href="https://snir.cs.illinois.edu/">Marc Snir</a>, where I worked on designing better communication libraries for highly dynamic/irregular HPC programming systems and applications.</p>
-                            <p>I lead the development of <a href="https://github.com/uiuc-hpc/lci">LCI</a> and
-                                <a href="https://github.com/AMDResearch/kiwi">KIWI</a>
-                                and have contributed to <a href="https://www.mpich.org/">MPICH</a>, 
-                                <a href="https://hpx.stellar-group.org/">HPX</a>, 
-                                <a href="https://legion.stanford.edu/">Legion</a>, and 
-                                <a href="https://charmplusplus.org/">Charm++</a>.</p>
-                            <p align="center">
-                                <a href="source/JiakunYanCV.pdf">CV</a> &nbsp;/&nbsp;
-                                <!-- <a href="blog/index.html">Blogs</a> &nbsp;/&nbsp; -->
-                                <a href="https://github.com/JiakunYan/">GitHub</a>
-                                <!-- <a href="https://www.linkedin.com/">LinkedIn</a> -->
-                            </p>
-                        </td>
-                    </tr>
-                </table>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <!-- Contact me -->
-                <heading>Contact me</heading>
-                <table class="subsection">
-                    <tr>
-                        <td style="vertical-align: top;"><b>Email</b></td>
-                        <td style="padding-left: 50px;">
-                            jiakun.yan[AT]amd[DOT]com<br>
-                            jiakunyan1998[AT]gmail[DOT]com
-                        </td>
-                    </tr>
-                </table>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <!-- Education -->
-                <heading>Education</heading>
-                <table class="subsection">
-                    <tbody>
-                        <tr>
-                            <td>
-                                <p><strong>University of Illinois at Urbana-Champaign</strong>, USA, from Aug. 2020 to Dec. 2025<br>
-                                    Ph.D. in Computer Science, advised by <a href="https://snir.cs.illinois.edu/">Marc Snir</a><br>
-                                    Dissertation: <em>Rethinking Communication Libraries for Asynchronous Multithreaded Runtimes</em></p>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <p><strong>Shanghai Jiao Tong University</strong>, China, from Sep. 2016 to June 2020<br>
-                                    Department of Computer Science & Zhiyuan College, Bachelor of Engineering</p>
-                            </td>
-                        </tr>
-<!--                        <tr>-->
-<!--                            <td>-->
-<!--                                <p><strong>University of California, Berkeley</strong>, USA, from Jan. 2019 to May 2019<br>-->
-<!--                                    Exchange Student</p>-->
-<!--                            </td>-->
-<!--                        </tr>-->
-                    </tbody>
-                </table>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <!-- Experience -->
-                <heading>Experience</heading>
-                <table class="subsection">
-                    <tbody>
-                        <tr>
-                            <td>
-                                <p>AMD Research, USA, from Jan. 2026 to present<br>
-                                    Software System Design Engineer, working with Brad Beckmann</p>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <p>GPU Software - Legate Group, NVIDIA Research, USA, from May. 2024 to Aug. 2024<br>
-                                    Software Engineer Intern, working with Manolis Papadakis and Hessam Mirsadeghi</p>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <p>Programming Models and Runtime Systems (PMRS) Group, Argonne National Laboratory, USA, from May. 2023 to Aug. 2023<br>
-                                    Research Assistant, working with <a href="https://www.mcs.anl.gov/~yguo/">Yanfei Guo</a></p>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <p>Programming Systems and Applications Research Group, NVIDIA Research, USA, from May. 2022 to Aug. 2022<br>
-                                    Research Assistant, working with <a href="https://lightsighter.org/">Michael Bauer</a> and <a href="https://mgarland.org/">Michael Garland</a></p>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <p><a href="https://passion.lbl.gov/"><strong>PASSION Lab</strong></a>, Lawrence Berkeley National Laboratory, USA, from Aug. 2019 to Jan. 2020<br>
-                                    Research Assistant, working with <a href="https://people.eecs.berkeley.edu/~aydin/">Aydın Buluç</a> and <a href="https://people.eecs.berkeley.edu/~yelick/">Kathy Yelick</a></a></p>
-                            </td>
-                        </tr>
-                    </tbody>
-                </table>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <!-- Publications -->
-                <heading>Publications</heading>
-                <table class="subsection">
-                    <tr>
-                        <td><strong>Jiakun Yan</strong>, Shiksha Patel, David Sidler, Gengyu Rao, Brandon Potter, and Bradford Beckmann. "A Fast, Programmable GPU-to-CPU Invocation Layer for GPU-Initiated Communication." arXiv preprint, 2026.
-                            [ <a href="https://arxiv.org/abs/2611.23848">preprint</a> | <a href="https://github.com/AMDResearch/kiwi">code</a> ]</td>
-                    </tr>
-                    <tr>
-                        <td>Ritvik Rao, <strong>Jiakun Yan</strong>, Aditya Bhosale, and Laxmikant V. Kalé. "Reconverse: A New Scheduling Library for Multithreaded Task-Based Runtime Systems." In Workshops of The International Conference for High Performance Computing, Networking, Storage, and Analysis (SC-W), 2026.</td>
-                    </tr>
-                    <tr>
-                        <td>Johnathan Alsop, Bradford Beckmann, Brandon Potter, <strong>Jiakun Yan</strong>, Aurelien Bouteiller, Omri Mor, Fabian Ritter, Tony Tye, and Sameer Sahasrabuddhe. "A New Lens on Multi-GPU Communication: API-Level Memory Models for Portable Optimization." arXiv preprint, 2026.
-                            [ <a href="https://arxiv.org/abs/2610.16190">preprint</a> ]</td>
-                    </tr>
-                    <tr>
-                        <td>Minyu Cheng, <strong>Jiakun Yan</strong>, and Marc Snir. "Multithreaded Fine-Grained Asynchronous BSP for Integer Sorting with LCI and OpenMP." In Workshop on Advances in Parallel and Distributed Computational Models (IPDPS APDCM), 2026.
-                            [ <a href="https://arxiv.org/abs/2605.25340">preprint</a> ]</td>
-                    </tr>
-                    <tr>
-                        <td>Gregor Daiß, Patrick Diehl, <strong>Jiakun Yan</strong>, John K. Holmen, Rahulkumar Gayatri, Christoph Junghans, Alexander Straub et al. "Asynchronous-Many-Task Systems: Challenges and Opportunities--Scaling an AMR Astrophysics Code on Exascale machines using Kokkos and HPX." International Journal of High Performance Computing Applications 40(2):196–216, 2026.
-                            [ <a href="https://arxiv.org/abs/2412.15518">preprint</a> ]</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Jiakun Yan</strong>, and Marc Snir. "LCI: a Lightweight Communication Interface for Efficient Asynchronous Multithreaded Communication." The International Conference for High Performance Computing, Networking, Storage, and Analysis (SC), 2025.
-                            [ <a href="https://arxiv.org/abs/2505.01864">preprint</a> ]</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Jiakun Yan</strong>, Marc Snir, and Yanfei Guo. "Examining MPI and its Extensions for Asynchronous Multithreaded Communication." Proceedings of the 32nd European MPI Users' Group Meeting (EuroMPI), 2025.
-                            [ <a href="source/eurompi25_hpx_mpich.pdf">preprint</a> ]</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Jiakun Yan</strong>, Hartmut Kaiser, and Marc Snir. "Understanding the Communication Needs of Asynchronous Many-Task Systems--A Case Study of HPX+ LCI." arXiv preprint, 2025.
-                            [ <a href="https://arxiv.org/abs/2503.12774">preprint</a> ]</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Jiakun Yan</strong>, and Marc Snir. "Contemplating a Lightweight Communication Interface for Asynchronous Many-Task Systems" In Workshop on Asynchronous Many-Task Systems and Applications (WAMTA), 2025.
-                            [ <a href="https://arxiv.org/abs/2503.15400">preprint</a> ]</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Jiakun Yan</strong>, Hartmut Kaiser, and Marc Snir. "Design and Analysis of
-                            the Network Software Stack of an Asynchronous Many-task System – The
-                            LCI parcelport of HPX" In Workshops of The International Conference on
-                            High Performance Computing, Network, Storage, and Analysis (SC-W), 2023.
-                            [ <a href="source/paw-atm23_hpx_lci.pdf">pdf</a> ]</td>
-                    </tr>
-                    <tr>
-                        <td>Benjamin Brock, Yuxin Chen, <strong>Jiakun Yan</strong>, John Owens, Aydın Buluç,
-                            and Katherine Yelick. "RDMA vs. RPC for Implementing Distributed Data Structures"
-                            In Workshop on Irregular Applications: Architectures and Algorithms (IA<sup>3</sup>), 2019.
-                            [ <a href="https://arxiv.org/abs/1910.02158">pdf</a> ]</td>
-                    </tr>
-                </table>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <!-- Awards -->
-                <heading>Awards</heading>
-                <table class="oneLineSubsection">
-                    <tr>
-                        <td>Best Poster Award, <a href="https://wamta24.icl.utk.edu/">WAMTA24</a>,
-                            A Lightweight Communication Interface for Asynchronous Many-Task Systems, Feb. 2024,
-                            [<a href="https://zenodo.org/records/10681468">Zenodo</a> |
-                             <a href="source/WAMTA24_LCI_Poster.pdf">pdf</a>]</td>
-                    </tr>
-                </table>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <!-- Talks -->
-                <heading>Talks</heading>
-                <table class="oneLineSubsection">
-                    <tr>
-                        <td><a href="https://appliedcomputerscienceseries.lanl.gov/">Advances in Applied Computer Science Invited Speaker Series, LANL</a>, LCI: a Lightweight Communication Interface for Asynchronous Multithreaded Communication, May. 27th, 2025</td>
-                    </tr>
-                    <tr>
-                        <td><a href="https://jlesc.github.io/events/17th-jlesc-workshop/">17th JLESC Workshop</a>, LCI: a Lightweight Communication Interface for efficient asynchronous multithreaded communication, May. 13th, 2025</td>
-                    </tr>
-                    <tr>
-                        <td><a href="https://charmworkshop24.github.io/">Charm++ Workshop 2024</a>, Lightweight Communication Interface: High-Performance Communication Support for Asynchronous Many-Task Systems, Apr. 25th, 2024</td>
-                    </tr>
-                    <tr>
-                        <td><a href="https://publish.illinois.edu/14th-jlesc-workshop/agenda/">14th JLESC Workshop</a>, Lightweight Communication Interface: Efficient Message Passing support for irregular, multithreaded communication, Sep. 28th, 2022</td>
-                    </tr>
-                </table>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <!-- Services -->
-                <heading>Services</heading>
-                <table class="oneLineSubsection">
-                    <tr>
-                        <td>Program Committee: IEEE IPDPS 2027 (AI/ML track)</td>
-                    </tr>
-                    <tr>
-                        <td>Session Chair: WAMTA 2025</td>
-                    </tr>
-                </table>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <!-- Project -->
-                <heading>Projects</heading>
-                <table class="projectSubsection">
-                    <tr>
-                        <td width="0%">
-                        </td>
-                        <td width="100%" valign="top">
-                            <p><strong>KIWI</strong><br>
-                                A reverse-offload programming model for GPUs<br>
-                                Jan. 2026 - present<br>
-                                <a href="https://github.com/AMDResearch/kiwi">GitHub</a> | <a href="https://arxiv.org/abs/2611.23848">Paper</a>
-                            </p>
-                            <p>KIWI lets GPUs offload work to CPUs through a fast, programmable interface. Its expert-parallel layer, KIWI-EP, communicates up to 2.3x faster than existing libraries and has been integrated into AMD's <a href="https://github.com/ROCm/mori">MORI</a> library.</p>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td width="0%">
-                            <!-- <img class="auto" src="./source/I don't know....png"> -->
-                        </td>
-                        <td width="100%" valign="top">
-                            <p><strong>The Lightweight Communication Interface (LCI)</strong><br>
-                                A communication library for asynchronous multithreaded communication<br>
-                                Aug. 2020 - present<br>
-                                <a href="https://github.com/uiuc-hpc/lci">GitHub</a>
-                            </p>
-                            <p>LCI is a communication library designed for task-based runtime systems and other programs whose many threads communicate independently. I have been its principal developer since 2020 and designed its current version, LCI 2. LCI is the network layer of Charm++ 9 and a network backend of HPX.</p>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td width="0%">
-                            <!-- <img class="auto" src="./source/I don't know....png"> -->
-                        </td>
-                        <td width="100%" valign="top">
-                            <p><strong>HPX and Charm++ on LCI</strong><br>
-                                Bringing LCI to task-based runtime systems<br>
-                                Aug. 2021 - present<br>
-                                <a href="https://hpx-docs.stellar-group.org/latest/html/manual/using_the_lci_parcelport.html">HPX Manual -- using the LCI parcelport</a>
-                            </p>
-                            <p>I wrote HPX's LCI parcelport, shipped since HPX 1.8.0, and its LCW parcelport, shipped in HPX 2.0.0. On 1,720 nodes of NERSC Perlmutter, the LCI parcelport ran the Octo-Tiger astrophysics code 1.73x faster than HPX's MPI parcelport. I also co-designed Reconverse, the new runtime system of Charm++ 9, designed its communication layer, and wrote its LCI backend.</p>
-                        </td>
-                    </tr>
-                    </table>
-            </td>
-        </tr>
-    </table>
-    <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=250&t=n&d=BNAu36RfS-Uza5EfDmhHC6zhzfFu8ZGKAA0oErCopGE'></script>
+    <main>
+        <header>
+            <img src="source/JiakunYan.jpg" alt="Photo of Jiakun Yan">
+            <div>
+                <h1>Jiakun Yan</h1>
+                <p class="role">Researcher, AMD Research</p>
+                <p>I work on GPU communication software and programming models for AI and HPC workloads at Advanced Micro Devices (AMD) Research.</p>
+                <p>Before that, I completed a Ph.D. in computer science at the University of Illinois at Urbana-Champaign, advised by <a href="https://snir.cs.illinois.edu/">Marc Snir</a>, where I worked on designing better communication libraries for highly dynamic/irregular HPC programming systems and applications.</p>
+                <p>I lead the development of <a href="https://github.com/uiuc-hpc/lci">LCI</a> and <a href="https://github.com/AMDResearch/kiwi">KIWI</a> and have contributed to <a href="https://www.mpich.org/">MPICH</a>, <a href="https://hpx.stellar-group.org/">HPX</a>, <a href="https://legion.stanford.edu/">Legion</a>, and <a href="https://charmplusplus.org/">Charm++</a>.</p>
+                <p class="links">
+                    <a href="source/JiakunYanCV.pdf">CV</a>
+                    <a href="https://github.com/JiakunYan/">GitHub</a>
+                </p>
+                <p class="detail">jiakun.yan[AT]amd[DOT]com &nbsp;·&nbsp; jiakunyan1998[AT]gmail[DOT]com</p>
+            </div>
+        </header>
+
+        <section>
+            <h2>Publications</h2>
+            <ul class="plain">
+                <li class="pub">
+                    <span class="tag">Preprint</span>
+                    <div>
+                        <div class="pub-title">A Fast, Programmable GPU-to-CPU Invocation Layer for GPU-Initiated Communication</div>
+                        <div><span class="me">Jiakun Yan</span>, Shiksha Patel, David Sidler, Gengyu Rao, Brandon Potter, and Bradford Beckmann</div>
+                        <div class="detail">arXiv preprint, 2026 · <a href="https://arxiv.org/abs/2611.23848">preprint</a> · <a href="https://github.com/AMDResearch/kiwi">code</a></div>
+                    </div>
+                </li>
+                <li class="pub">
+                    <span class="tag">SC-W'26</span>
+                    <div>
+                        <div class="pub-title">Reconverse: A New Scheduling Library for Multithreaded Task-Based Runtime Systems</div>
+                        <div>Ritvik Rao, <span class="me">Jiakun Yan</span>, Aditya Bhosale, and Laxmikant V. Kalé</div>
+                        <div class="detail">Workshops of the International Conference for High Performance Computing, Networking, Storage, and Analysis (SC-W), 2026</div>
+                    </div>
+                </li>
+                <li class="pub">
+                    <span class="tag">Preprint</span>
+                    <div>
+                        <div class="pub-title">A New Lens on Multi-GPU Communication: API-Level Memory Models for Portable Optimization</div>
+                        <div>Johnathan Alsop, Bradford Beckmann, Brandon Potter, <span class="me">Jiakun Yan</span>, Aurelien Bouteiller, Omri Mor, Fabian Ritter, Tony Tye, and Sameer Sahasrabuddhe</div>
+                        <div class="detail">arXiv preprint, 2026 · <a href="https://arxiv.org/abs/2610.16190">preprint</a></div>
+                    </div>
+                </li>
+                <li class="pub">
+                    <span class="tag">APDCM'26</span>
+                    <div>
+                        <div class="pub-title">Multithreaded Fine-Grained Asynchronous BSP for Integer Sorting with LCI and OpenMP</div>
+                        <div>Minyu Cheng, <span class="me">Jiakun Yan</span>, and Marc Snir</div>
+                        <div class="detail">Workshop on Advances in Parallel and Distributed Computational Models (IPDPS APDCM), 2026 · <a href="https://arxiv.org/abs/2605.25340">preprint</a></div>
+                    </div>
+                </li>
+                <li class="pub">
+                    <span class="tag">IJHPCA'26</span>
+                    <div>
+                        <div class="pub-title">Asynchronous-Many-Task Systems: Challenges and Opportunities — Scaling an AMR Astrophysics Code on Exascale Machines Using Kokkos and HPX</div>
+                        <div>Gregor Daiß, Patrick Diehl, <span class="me">Jiakun Yan</span>, John K. Holmen, Rahulkumar Gayatri, Christoph Junghans, Alexander Straub, et al.</div>
+                        <div class="detail">International Journal of High Performance Computing Applications 40(2):196–216, 2026 · <a href="https://arxiv.org/abs/2412.15518">preprint</a></div>
+                    </div>
+                </li>
+                <li class="pub">
+                    <span class="tag">SC'25</span>
+                    <div>
+                        <div class="pub-title">LCI: a Lightweight Communication Interface for Efficient Asynchronous Multithreaded Communication</div>
+                        <div><span class="me">Jiakun Yan</span> and Marc Snir</div>
+                        <div class="detail">International Conference for High Performance Computing, Networking, Storage, and Analysis (SC), 2025 · <a href="https://arxiv.org/abs/2505.01864">preprint</a></div>
+                    </div>
+                </li>
+                <li class="pub">
+                    <span class="tag">EuroMPI'25</span>
+                    <div>
+                        <div class="pub-title">Examining MPI and its Extensions for Asynchronous Multithreaded Communication</div>
+                        <div><span class="me">Jiakun Yan</span>, Marc Snir, and Yanfei Guo</div>
+                        <div class="detail">32nd European MPI Users' Group Meeting (EuroMPI), 2025 · <a href="source/eurompi25_hpx_mpich.pdf">preprint</a></div>
+                    </div>
+                </li>
+                <li class="pub">
+                    <span class="tag">Preprint</span>
+                    <div>
+                        <div class="pub-title">Understanding the Communication Needs of Asynchronous Many-Task Systems — A Case Study of HPX+LCI</div>
+                        <div><span class="me">Jiakun Yan</span>, Hartmut Kaiser, and Marc Snir</div>
+                        <div class="detail">arXiv preprint, 2025 · <a href="https://arxiv.org/abs/2503.12774">preprint</a></div>
+                    </div>
+                </li>
+                <li class="pub">
+                    <span class="tag">WAMTA'25</span>
+                    <div>
+                        <div class="pub-title">Contemplating a Lightweight Communication Interface for Asynchronous Many-Task Systems</div>
+                        <div><span class="me">Jiakun Yan</span> and Marc Snir</div>
+                        <div class="detail">Workshop on Asynchronous Many-Task Systems and Applications (WAMTA), 2025 · <a href="https://arxiv.org/abs/2503.15400">preprint</a></div>
+                    </div>
+                </li>
+                <li class="pub">
+                    <span class="tag">SC-W'23</span>
+                    <div>
+                        <div class="pub-title">Design and Analysis of the Network Software Stack of an Asynchronous Many-task System — The LCI parcelport of HPX</div>
+                        <div><span class="me">Jiakun Yan</span>, Hartmut Kaiser, and Marc Snir</div>
+                        <div class="detail">Workshops of the International Conference on High Performance Computing, Network, Storage, and Analysis (SC-W), 2023 · <a href="source/paw-atm23_hpx_lci.pdf">pdf</a></div>
+                    </div>
+                </li>
+                <li class="pub">
+                    <span class="tag">IA³'19</span>
+                    <div>
+                        <div class="pub-title">RDMA vs. RPC for Implementing Distributed Data Structures</div>
+                        <div>Benjamin Brock, Yuxin Chen, <span class="me">Jiakun Yan</span>, John Owens, Aydın Buluç, and Katherine Yelick</div>
+                        <div class="detail">Workshop on Irregular Applications: Architectures and Algorithms (IA<sup>3</sup>), 2019 · <a href="https://arxiv.org/abs/1910.02158">pdf</a></div>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="project">
+                <div class="entry-head">
+                    <strong>KIWI</strong>
+                    <span class="date">Jan. 2026 – present</span>
+                </div>
+                <div class="detail">A reverse-offload programming model for GPUs · <a href="https://github.com/AMDResearch/kiwi">GitHub</a> · <a href="https://arxiv.org/abs/2611.23848">Paper</a></div>
+                <p>KIWI lets GPUs offload work to CPUs through a fast, programmable interface. Its expert-parallel layer, KIWI-EP, communicates up to 2.3x faster than existing libraries and has been integrated into AMD's <a href="https://github.com/ROCm/mori">MORI</a> library.</p>
+            </div>
+            <div class="project">
+                <div class="entry-head">
+                    <strong>The Lightweight Communication Interface (LCI)</strong>
+                    <span class="date">Aug. 2020 – present</span>
+                </div>
+                <div class="detail">A communication library for asynchronous multithreaded communication · <a href="https://github.com/uiuc-hpc/lci">GitHub</a></div>
+                <p>LCI is a communication library designed for task-based runtime systems and other programs whose many threads communicate independently. I have been its principal developer since 2020 and designed its current version, LCI 2. LCI is the network layer of Charm++ 9 and a network backend of HPX.</p>
+            </div>
+            <div class="project">
+                <div class="entry-head">
+                    <strong>HPX and Charm++ on LCI</strong>
+                    <span class="date">Aug. 2021 – present</span>
+                </div>
+                <div class="detail">Bringing LCI to task-based runtime systems · <a href="https://hpx-docs.stellar-group.org/latest/html/manual/using_the_lci_parcelport.html">HPX Manual — using the LCI parcelport</a></div>
+                <p>I wrote HPX's LCI parcelport, shipped since HPX 1.8.0, and its LCW parcelport, shipped in HPX 2.0.0. On 1,720 nodes of NERSC Perlmutter, the LCI parcelport ran the Octo-Tiger astrophysics code 1.73x faster than HPX's MPI parcelport. I also co-designed Reconverse, the new runtime system of Charm++ 9, designed its communication layer, and wrote its LCI backend.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <ul class="plain">
+                <li>
+                    <div class="entry-head">
+                        <strong>AMD Research</strong>
+                        <span class="date">Jan. 2026 – present</span>
+                    </div>
+                    <div class="detail">Software System Design Engineer, working with Brad Beckmann</div>
+                </li>
+                <li>
+                    <div class="entry-head">
+                        <strong>NVIDIA Research, GPU Software – Legate Group</strong>
+                        <span class="date">May 2024 – Aug. 2024</span>
+                    </div>
+                    <div class="detail">Software Engineer Intern, working with Manolis Papadakis and Hessam Mirsadeghi</div>
+                </li>
+                <li>
+                    <div class="entry-head">
+                        <strong>Argonne National Laboratory, Programming Models and Runtime Systems Group</strong>
+                        <span class="date">May 2023 – Aug. 2023</span>
+                    </div>
+                    <div class="detail">Research Assistant, working with <a href="https://www.mcs.anl.gov/~yguo/">Yanfei Guo</a></div>
+                </li>
+                <li>
+                    <div class="entry-head">
+                        <strong>NVIDIA Research, Programming Systems and Applications Research Group</strong>
+                        <span class="date">May 2022 – Aug. 2022</span>
+                    </div>
+                    <div class="detail">Research Assistant, working with <a href="https://lightsighter.org/">Michael Bauer</a> and <a href="https://mgarland.org/">Michael Garland</a></div>
+                </li>
+                <li>
+                    <div class="entry-head">
+                        <strong>Lawrence Berkeley National Laboratory, <a href="https://passion.lbl.gov/">PASSION Lab</a></strong>
+                        <span class="date">Aug. 2019 – Jan. 2020</span>
+                    </div>
+                    <div class="detail">Research Assistant, working with <a href="https://people.eecs.berkeley.edu/~aydin/">Aydın Buluç</a> and <a href="https://people.eecs.berkeley.edu/~yelick/">Kathy Yelick</a></div>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <ul class="plain">
+                <li>
+                    <div class="entry-head">
+                        <strong>University of Illinois at Urbana-Champaign</strong>
+                        <span class="date">Aug. 2020 – Dec. 2025</span>
+                    </div>
+                    <div>Ph.D. in Computer Science, advised by <a href="https://snir.cs.illinois.edu/">Marc Snir</a></div>
+                    <div class="detail">Dissertation: <em>Rethinking Communication Libraries for Asynchronous Multithreaded Runtimes</em></div>
+                </li>
+                <li>
+                    <div class="entry-head">
+                        <strong>Shanghai Jiao Tong University</strong>
+                        <span class="date">Sep. 2016 – June 2020</span>
+                    </div>
+                    <div>B.Eng. in Computer Science, Zhiyuan College</div>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Talks</h2>
+            <ul class="plain">
+                <li>
+                    <div class="entry-head">
+                        <span>LCI: a Lightweight Communication Interface for Asynchronous Multithreaded Communication</span>
+                        <span class="date">May 2025</span>
+                    </div>
+                    <div class="detail">Invited talk, <a href="https://appliedcomputerscienceseries.lanl.gov/">Advances in Applied Computer Science Speaker Series</a>, Los Alamos National Laboratory</div>
+                </li>
+                <li>
+                    <div class="entry-head">
+                        <span>LCI: a Lightweight Communication Interface for Efficient Asynchronous Multithreaded Communication</span>
+                        <span class="date">May 2025</span>
+                    </div>
+                    <div class="detail"><a href="https://jlesc.github.io/events/17th-jlesc-workshop/">17th JLESC Workshop</a></div>
+                </li>
+                <li>
+                    <div class="entry-head">
+                        <span>Lightweight Communication Interface: High-Performance Communication Support for Asynchronous Many-Task Systems</span>
+                        <span class="date">Apr. 2024</span>
+                    </div>
+                    <div class="detail"><a href="https://charmworkshop24.github.io/">Charm++ Workshop 2024</a></div>
+                </li>
+                <li>
+                    <div class="entry-head">
+                        <span>Lightweight Communication Interface: Efficient Message Passing Support for Irregular, Multithreaded Communication</span>
+                        <span class="date">Sep. 2022</span>
+                    </div>
+                    <div class="detail"><a href="https://publish.illinois.edu/14th-jlesc-workshop/agenda/">14th JLESC Workshop</a></div>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Awards and Service</h2>
+            <ul class="plain">
+                <li>Best Poster Award, <a href="https://wamta24.icl.utk.edu/">WAMTA 2024</a>: <em>A Lightweight Communication Interface for Asynchronous Many-Task Systems</em> · <a href="https://zenodo.org/records/10681468">Zenodo</a> · <a href="source/WAMTA24_LCI_Poster.pdf">pdf</a></li>
+                <li>Program Committee, IEEE IPDPS 2027 (AI/ML track)</li>
+                <li>Session Chair, WAMTA 2025</li>
+            </ul>
+        </section>
+
+        <footer>Last updated December 2026</footer>
+    </main>
 </body>
 
 </html>
