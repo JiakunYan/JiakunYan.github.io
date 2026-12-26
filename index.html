@@ -18,6 +18,45 @@
             --rule: #e5e5e5;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background: rgba(255, 255, 255, 0.96);
+            border-bottom: 1px solid var(--rule);
+        }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 12px 24px;
+        }
+
+        .nav-name {
+            color: var(--text);
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 18px;
+            overflow-x: auto;
+            white-space: nowrap;
+        }
+
+        section {
+            scroll-margin-top: 56px;
+        }
+
         * {
             box-sizing: border-box;
         }
@@ -33,7 +72,7 @@
         main {
             max-width: 820px;
             margin: 0 auto;
-            padding: 48px 24px 64px;
+            padding: 40px 24px 64px;
         }
 
         a {
@@ -146,6 +185,14 @@
         }
 
         @media (max-width: 640px) {
+            .nav-name {
+                display: none;
+            }
+
+            .nav-inner {
+                padding: 10px 18px;
+            }
+
             main {
                 padding: 28px 18px 48px;
             }
@@ -170,6 +217,20 @@
 </head>
 
 <body>
+    <nav>
+        <div class="nav-inner">
+            <a class="nav-name" href="#">Jiakun Yan</a>
+            <div class="nav-links">
+                <a href="#projects">Projects</a>
+                <a href="#publications">Publications</a>
+                <a href="#education">Education</a>
+                <a href="#experience">Experience</a>
+                <a href="#talks">Talks</a>
+                <a href="#awards">Awards</a>
+                <a href="source/JiakunYanCV.pdf">CV</a>
+            </div>
+        </div>
+    </nav>
     <main>
         <header>
             <img src="source/JiakunYan.jpg" alt="Photo of Jiakun Yan">
@@ -187,7 +248,7 @@
             </div>
         </header>
 
-        <section>
+        <section id="projects">
             <h2>Projects</h2>
             <div class="project">
                 <div class="entry-head">
@@ -215,7 +276,7 @@
             </div>
         </section>
 
-        <section>
+        <section id="publications">
             <h2>Publications</h2>
             <h3>2026</h3>
             <ul class="plain">
@@ -308,7 +369,7 @@
             </ul>
         </section>
 
-        <section>
+        <section id="education">
             <h2>Education</h2>
             <ul class="plain">
                 <li>
@@ -329,7 +390,7 @@
             </ul>
         </section>
 
-        <section>
+        <section id="experience">
             <h2>Experience</h2>
             <ul class="plain">
                 <li>
@@ -370,7 +431,7 @@
             </ul>
         </section>
 
-        <section>
+        <section id="talks">
             <h2>Talks</h2>
             <ul class="plain">
                 <li>
@@ -404,7 +465,7 @@
             </ul>
         </section>
 
-        <section>
+        <section id="awards">
             <h2>Awards and Service</h2>
             <ul class="plain">
                 <li>Best Poster Award, <a href="https://wamta24.icl.utk.edu/">WAMTA 2024</a>: <em>A Lightweight Communication Interface for Asynchronous Many-Task Systems</em> · <a href="https://zenodo.org/records/10681468">Zenodo</a> · <a href="source/WAMTA24_LCI_Poster.pdf">pdf</a></li>
